@@ -29,11 +29,11 @@ const SERVICES = [
     title: 'Transferts Privés',
     description: 'Aéroport, Hôtel, Villa. Chauffeurs professionnels et véhicules premium.',
     icon: Car,
-    image: 'https://image.noelshack.com/fichiers/2026/14/7/1775414070-chauffeur-prive.jpg',
+    image: 'https://image.noelshack.com/fichiers/2026/14/7/1775426181-capture-d-cran-2026-04-05-235532.jpg',
   },
   {
     id: 'villas',
-    title: 'Villas & Riads',
+    title: 'Villas',
     description: 'Une sélection exclusive des plus belles demeures de Marrakech.',
     icon: Home,
     image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800',
